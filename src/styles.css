@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Small helpers and overrides */
+:root { --accent: #7c3aed }
+html,body,#root{height:100%}
+body{@apply bg-slate-900 text-slate-100 antialiased}
+.container{max-width:1000px;margin:0 auto;padding:2rem}
+
+.profile-img{@apply w-28 h-28 rounded-full object-cover ring-4 ring-white/5 shadow-lg}
+.cta{@apply inline-block px-4 py-2 rounded-lg text-white bg-gradient-to-r from-purple-600 to-indigo-600}
+
+.card{@apply bg-white/5 p-4 rounded-xl shadow-md}
+.site-footer{@apply py-8 text-slate-400 text-center}
+
+@layer components {
+	.img-glow:hover { box-shadow: 0 12px 40px rgba(124,58,237,0.25); transform: translateY(-3px); }
+	.blob-glow { filter: drop-shadow(0 20px 40px rgba(7,10,37,0.6)); }
+	.glass-card { background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); backdrop-filter: blur(6px); }
+}
+

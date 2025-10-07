@@ -1,0 +1,1 @@
+If you'd like I can also run `npm install` and `npm run dev` for you here to verify the dev server starts — tell me to proceed and I'll run the commands in a terminal.
